@@ -63,8 +63,8 @@ test("null test", () => {
 });
 
 test("undefined test", () => {
-  let something;
-  expect(something).toBeUndefined();
+  let result;
+  expect(result).toBeUndefined();
 });
 
 test('defined test', () => {
