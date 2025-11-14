@@ -11,25 +11,25 @@ test("sum(2,2) should fail if expecting 5", () => {
 
 // toEqual
 test("createUser return the correct object", () => {
-  const user = utils.createUser("Alice", 30);
+  const user = utils.createUser("Gloria", 30);
   expect(user).toEqual({
-    name: "Alice",
+    name: "Gloria",
     age: 30,
     createdAt: user.createdAt,
   });
 });
 
 test("should fail if name does not match", () => {
-  const user = utils.createUser("Alice", 30);
+  const user = utils.createUser("Gloria", 30);
   expect(user).toEqual({
-    name: "Bob",
+    name: "Job",
     age: 30,
     createdAt: user.createdAt,
   });
 });
 
 // toStrictEqual
-test("toStrictEqual dletects extra undefined property", () =>{
+test("toStrictEqual detects extra undefined property", () =>{
   expect({ a: 1}).toStrictEqual({ a: 1});
 });
 
@@ -44,8 +44,8 @@ test("sum(1, 1 should not be 3", () => {
 });
 
 test("user name should not match wrong regix", () => {
-  const user = utils.createUser("Alice", 30);
-  expect(user.name).not.toMatch(/Bob/);
+  const user = utils.createUser("Gloria", 30);
+  expect(user.name).not.toMatch(/Job/);
 });
 
 // TRUTHINESS MATCHERS
@@ -68,7 +68,7 @@ test("undefined test", () => {
 });
 
 test('defined test', () => {
-  const user = utils.createUser('Alice', 25);
+  const user = utils.createUser('Gloria', 25);
   expect(user.name).toBeDefined();
 });
 
@@ -87,25 +87,25 @@ test('approximateDivision(0.3, 0.1) close to 3', () => {
 
 // STRING MATCHERS
 test('name matches pattern', () => {
-  const user = utils.createUser('Alice', 30);
-  expect(user.name).toMatch(/Alic/);
+  const user = utils.createUser('Glora', 30);
+  expect(user.name).toMatch(/Gloria/);
 });
 
 test('string not matching', () => {
-  const user = utils.createUser('Alice', 30);
-  expect(user.name).not.toMatch(/Bob/);
+  const user = utils.createUser('Gloria', 30);
+  expect(user.name).not.toMatch(/Job/);
 });
 
 
 // ARRAYS / ITERABLES
 test('array contains a value', () => {
-  const users = ['Alice', 'Bob', 'Carol'];
-  expect(users).toContain('Alice');
+  const users = ['Gloria', 'Job', 'Carol'];
+  expect(users).toContain('Gloria');
 });
 
 test('array does not contain a value', () => {
-  const users = ['Alice', 'Bob', 'Carol'];
-  expect(users).not.toContain('Dave');
+  const users = ['Gloria', 'Job', 'Carol'];
+  expect(users).not.toContain('Livan');
 });
 
 test('Set contains value', () => {
@@ -123,7 +123,7 @@ test('parseJSON throws for invalid JSON', () => {
 });
 
 test('parseJSON does not throw for valid JSON', () => {
-  expect(() => utils.parseJSON('{"name":"Alice"}')).not.toThrow();
+  expect(() => utils.parseJSON('{"name":"Gloria"}')).not.toThrow();
 });
 
 
